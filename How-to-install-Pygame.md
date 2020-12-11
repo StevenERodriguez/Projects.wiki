@@ -1,0 +1,1 @@
+All instructions and guides can be found at https://www.pygame.org/wiki/GettingStarted
