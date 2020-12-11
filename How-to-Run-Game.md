@@ -1,0 +1,1 @@
+Copy paste or download code into a python IDLE and save as .py.
